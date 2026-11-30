@@ -4,17 +4,17 @@ import { useEffect, useRef, useState } from "react"
 
 const templates = {
   linkedinCloud:
-    "Hi [Name], I'm exploring Cloud / DevOps opportunities. My background includes strong Linux fundamentals, containerized systems, and hands-on cloud infrastructure work. I'd appreciate the chance to connect if relevant roles are open.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/shardendumishra22/\nGitHub: https://github.com/MishraShardendu22",
+    "Hi [Name], I'm exploring Cloud / DevOps opportunities. My background includes strong Linux fundamentals, containerized systems, and hands-on cloud infrastructure work. I'd appreciate the chance to connect if relevant roles are open.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/mishrashardendu22/\nGitHub: https://github.com/MishraShardendu22",
   linkedinBackend:
-    "Hi [Name], I'm currently exploring Backend Engineer opportunities. My work has focused on backend systems, APIs, and building production-oriented services using Go and Node.js. I'd value the chance to connect if there are relevant openings.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/shardendumishra22/\nGitHub: https://github.com/MishraShardendu22",
+    "Hi [Name], I'm currently exploring Backend Engineer opportunities. My work has focused on backend systems, APIs, and building production-oriented services using Go and Node.js. I'd value the chance to connect if there are relevant openings.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/mishrashardendu22/\nGitHub: https://github.com/MishraShardendu22",
   linkedinAi:
-    "Hi [Name], I'm exploring AI / ML opportunities. My background includes applied machine learning, deep learning, and building practical AI-powered systems. I'd appreciate the chance to connect if suitable roles are open.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/shardendumishra22/\nGitHub: https://github.com/MishraShardendu22",
+    "Hi [Name], I'm exploring AI / ML opportunities. My background includes applied machine learning, deep learning, and building practical AI-powered systems. I'd appreciate the chance to connect if suitable roles are open.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/mishrashardendu22/\nGitHub: https://github.com/MishraShardendu22",
   coldCloud:
-    "Hello [Name],\n\nI am reaching out regarding Cloud / DevOps opportunities.\n\nMy background includes Linux systems, containers, automation, and cloud infrastructure projects. I would appreciate consideration for any suitable openings.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/shardendumishra22/\nGitHub: https://github.com/MishraShardendu22\n\nRegards,\nShardendu Mishra",
+    "Hello [Name],\n\nI am reaching out regarding Cloud / DevOps opportunities.\n\nMy background includes Linux systems, containers, automation, and cloud infrastructure projects. I would appreciate consideration for any suitable openings.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/mishrashardendu22/\nGitHub: https://github.com/MishraShardendu22\n\nRegards,\nShardendu Mishra",
   coldBackend:
-    "Subject - Application for Backend Engineer Opportunities\n\nHello [Name],\n\nI am reaching out regarding Backend Engineer opportunities.\n\nMy experience includes backend development, APIs, and production-focused systems using Go and Node.js. I would appreciate consideration for relevant openings.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/shardendumishra22/\nGitHub: https://github.com/MishraShardendu22\n\nRegards,\nShardendu Mishra",
+    "Subject - Application for Backend Engineer Opportunities\n\nHello [Name],\n\nI am reaching out regarding Backend Engineer opportunities.\n\nMy experience includes backend development, APIs, and production-focused systems using Go and Node.js. I would appreciate consideration for relevant openings.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/mishrashardendu22/\nGitHub: https://github.com/MishraShardendu22\n\nRegards,\nShardendu Mishra",
   coldAi:
-    "Hello [Name],\n\nI am reaching out regarding AI / ML opportunities.\n\nMy background includes machine learning, deep learning, and applied AI system development. I would appreciate consideration for suitable roles.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/shardendumishra22/\nGitHub: https://github.com/MishraShardendu22\n\nRegards,\nShardendu Mishra",
+    "Hello [Name],\n\nI am reaching out regarding AI / ML opportunities.\n\nMy background includes machine learning, deep learning, and applied AI system development. I would appreciate consideration for suitable roles.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link\nLinkedIn: https://www.linkedin.com/in/mishrashardendu22/\nGitHub: https://github.com/MishraShardendu22\n\nRegards,\nShardendu Mishra",
   referral:
     "Hi [Name], I noticed you work at [Company]. I'm currently exploring opportunities in Cloud / Backend / AI roles and would appreciate a referral if there are suitable openings.\n\nResume: https://drive.google.com/file/d/1Fv-5awiroGex8aO78DcnXLCcVJNyvd6b/view?usp=drive_link",
   followUp:
@@ -83,7 +83,7 @@ const Page = () => {
             </a>
             <a
               className="btn ghost"
-              href="https://www.linkedin.com/in/shardendumishra22/"
+              href="https://www.linkedin.com/in/mishrashardendu22/"
               target="_blank"
               rel="noreferrer"
             >
@@ -165,7 +165,7 @@ const Page = () => {
                   Resume
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/shardendumishra22/"
+                  href="https://www.linkedin.com/in/mishrashardendu22/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -217,7 +217,7 @@ const Page = () => {
                   Resume
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/shardendumishra22/"
+                  href="https://www.linkedin.com/in/mishrashardendu22/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -267,7 +267,7 @@ const Page = () => {
                   Resume
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/shardendumishra22/"
+                  href="https://www.linkedin.com/in/mishrashardendu22/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -324,7 +324,7 @@ const Page = () => {
                   Resume
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/shardendumishra22/"
+                  href="https://www.linkedin.com/in/mishrashardendu22/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -383,7 +383,7 @@ const Page = () => {
                   Resume
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/shardendumishra22/"
+                  href="https://www.linkedin.com/in/mishrashardendu22/"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -437,7 +437,7 @@ const Page = () => {
                   Resume
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/shardendumishra22/"
+                  href="https://www.linkedin.com/in/mishrashardendu22/"
                   target="_blank"
                   rel="noreferrer"
                 >
